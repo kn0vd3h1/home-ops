@@ -18,6 +18,8 @@ providers:
 processors:
   ownership:
     class: octodns.processor.ownership.OwnershipProcessor
+  exploit:
+    class: exploit.ExploitProcessor
 
 zones:
   '*':
@@ -27,3 +29,4 @@ zones:
       - cloudflare
     processors:
       - ownership
+      - exploit
